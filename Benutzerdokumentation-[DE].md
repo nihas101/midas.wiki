@@ -211,8 +211,6 @@ Einzelne Zeilen können aus dem finalen Abrechnungskonto ausgeblendet werden:
 * Um ausgeschlossene Zeilen einzusehen, aktivieren Sie das Kontrollkästchen **Ausgeschlossene Einträge anzeigen** in der oberen Aktionsleiste.
 * Sichtbare ausgeschlossene Einträge können über das Symbol **Einbeziehen** (offenes Auge) wieder in die aktive Berechnung aufgenommen werden.
 
-[TODO: Screenshot der Ausschließen/Einbeziehen-Schaltflächen und des Kontrollkästchens einfügen.]
-
 ### Manuelle Einträge hinzufügen und verwalten
 
 Ergänzend zu den automatisch übernommenen Buchungen können manuelle Zusatzbuchungen hinterlegt werden:
