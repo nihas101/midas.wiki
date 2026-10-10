@@ -1,7 +1,7 @@
 # Midas
 
 ## Deutsch
-* [User Dokumentation](https://github.com/nihas101/midas/wiki/User-Dokumentation-%5BDE%5D)
+* [Benutzerdokumentation](https://github.com/nihas101/midas/wiki/Benutzerdokumentation-%5BDE%5D)
 * [Admin Dokumentation](https://github.com/nihas101/midas/wiki/Admin-Dokumentation-%5BDE%5D)
 
 ## English
