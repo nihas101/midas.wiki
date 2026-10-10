@@ -93,7 +93,7 @@ Use the shareholder and year selectors in the header of the page. Once selected,
 
 The **Opening Balance** input field allows setting the starting balance for the selected year. Entering a valid opening balance value immediately saves it as a user-defined balance. An invalid or non-numeric amount visually marks the field as invalid and does not save the invalid value.
 
-[TODO: Add a screenshot highlighting the Opening Balance input field.]
+![Opening Balance Field](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_selection_opening_balance.png?raw=true)
 
 ### Automatically Updating Next Year's Opening Balance
 
@@ -103,7 +103,7 @@ The **Update this shareholder's opening balance for next year automatically** ch
 * If a user already manually entered an opening balance for the next year, enabling this setting triggers a warning dialog asking for confirmation before overwriting the existing value.
 * If the subsequent year is locked, this toggle is disabled.
 
-[TODO: Add a screenshot showing the auto-update checkbox and its confirmation dialog.]
+![Update Opening Balance Automatically](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_selection_opening_balance_warning.png?raw=true)
 
 ### Adding a Booking
 
@@ -169,7 +169,7 @@ Templates configured here appear automatically in the comment dropdown when addi
 
 ## Account Statements
 
-The Account Statements page presents the annual account statement overview for a selected shareholder and year, showing opening balances, grouped booking totals, and manual statement adjustments. It is available at:
+The Account Statements page presents the annual account statement overview for a selected shareholder and year, showing opening balances, automatically grouped booking totals, and manual statement adjustments. It is available at:
 
 `<base-url>/account-statements`
 
@@ -219,7 +219,7 @@ In addition to automatically aggregated bookings, you can add custom manual entr
 * Click **Save** to persist the entry.
 * Manual entries appear with an **Edit** button (to change the label or amount) and a **Delete** (trash) button to permanently remove the manual extra row.
 
-[TODO: Add a screenshot of the Add Manual Entry dialog.]
+![Account Statements - Add Manual Entry](https://github.com/nihas101/midas/blob/main/documentation/accountstatements/en/account_statements_add.png?raw=true)
 
 ### Discrepancy / Divergence Warning Banner
 
@@ -238,7 +238,7 @@ If there is a mismatch between the sum of active bookings and the calculated tot
 
 ## Interest Calculation
 
-The Interest Calculation page calculates interest for a selected shareholder and year. It is available at:
+The Interest Calculation page automatically calculates interest for a selected shareholder and year. It is available at:
 
 `<base-url>/interest-calculation`
 
@@ -264,7 +264,7 @@ Once both values have been selected, the page loads the applicable bookings and 
 
 The Interest Rate field defines the percentage used for the calculation.
 
-[TODO: Add a screenshot highlighting the Interest Rate field.]
+![Interest Rate Field](https://github.com/nihas101/midas/blob/main/documentation/interest/en/interest_selection_interest_rate.png?raw=true)
 
 When the interest rate is changed, the calculation is recalculated automatically.
 
@@ -274,12 +274,14 @@ Only valid percentage values can be entered. If an invalid value is entered, the
 
 The Update Interest Automatically checkbox controls whether the calculated interest is recorded as a booking in the Bookings View.
 
-[TODO: Add a screenshot highlighting the Update Interest Automatically checkbox.]
+![Update Interest Automatically](https://github.com/nihas101/midas/blob/main/documentation/interest/en/interest_selection_update_interest_automatically.png?raw=true)
 
 When enabled:
 * Any existing system-generated interest booking for the selected shareholder and year is updated with the newly calculated amount.
 * If no such booking exists, a new interest booking is created.
 * The generated booking is dated at the end of December of the selected year.
+
+![Update Interest Booking](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_automated_interest.png?raw=true)
 
 When disabled, the interest calculation is displayed but the corresponding interest booking is not automatically created or updated.
 
