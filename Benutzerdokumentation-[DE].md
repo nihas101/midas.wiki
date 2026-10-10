@@ -93,7 +93,7 @@ Nutzen Sie dazu die Auswahlelemente in der Kopfzeile der Seite. Nach der Auswahl
 
 Das Eingabefeld **Anfangssaldo** ermöglicht das Festlegen des Startbetrags für das gewählte Jahr. Die Eingabe eines gültigen Betrags speichert diesen sofort als benutzerdefinierten Anfangssaldo. Ein ungültiger oder nicht-numerischer Betrag markiert das Feld optisch als fehlerhaft und wird nicht gespeichert.
 
-[TODO: Screenshot mit Hervorhebung des Anfangssaldo-Feldes einfügen.]
+![Opening Balance Field](https://github.com/nihas101/midas/blob/main/documentation/bookings/de/bookings_selection_opening_balance.png?raw=true)
 
 ### Anfangssaldo des Folgejahres automatisch aktualisieren
 
@@ -103,7 +103,7 @@ Das Kontrollkästchen **Anfangssaldo dieses Gesellschafters für das nächste Ja
 * Wurde für das Folgejahr bereits manuell ein Anfangssaldo eingegeben, erscheint beim Aktivieren ein Warndialog mit der Bitte um Bestätigung, bevor der bestehende Wert überschrieben wird.
 * Ist das Folgejahr gesperrt, ist dieses Kontrollkästchen deaktiviert.
 
-[TODO: Screenshot des Auto-Update-Kontrollkästchens und des Bestätigungsdialogs einfügen.]
+![Update Opening Balance Automatically](https://github.com/nihas101/midas/blob/main/documentation/bookings/de/bookings_selection_opening_balance_warning.png?raw=true)
 
 ### Buchung hinzufügen
 
@@ -169,7 +169,7 @@ Hier hinterlegte Vorlagen erscheinen automatisch als Vorschläge bei der Eingabe
 
 ## Abrechnungskonto (Account Statements)
 
-Die Seite Abrechnungskonto stellt die Jahresübersicht des Abrechnungskontos für einen ausgewählten Gesellschafter und ein Jahr dar. Sie zeigt Anfangssalden, zusammengefasste Buchungssummen und manuelle Anpassungen. Sie ist erreichbar unter:
+Die Seite Abrechnungskonto stellt die Jahresübersicht des Abrechnungskontos für einen ausgewählten Gesellschafter und ein Jahr dar. Sie zeigt Anfangssalden, automatisiert zusammengefasste Buchungssummen und manuelle Anpassungen. Sie ist erreichbar unter:
 
 `<base-url>/account-statements`
 
@@ -219,7 +219,7 @@ Ergänzend zu den automatisch übernommenen Buchungen können manuelle Zusatzbuc
 * Klicken Sie auf **Speichern**.
 * Manuelle Einträge erhalten eine **Bearbeiten**-Schaltfläche (zur Anpassung von Text und Betrag) sowie eine **Löschen**-Schaltfläche (Papierkorb) zum dauerhaften Entfernen.
 
-[TODO: Screenshot des Dialogs "Manuellen Eintrag hinzufügen" einfügen.]
+![Account Statements - Add Manual Entry](https://github.com/nihas101/midas/blob/main/documentation/accountstatements/de/account_statements_add.png?raw=true)
 
 ### Warnhinweis bei Abweichungen (Diskrepanzen)
 
@@ -238,7 +238,7 @@ Weicht die Summe der Buchungen von der Summe der nicht-vortragsbezogenen Zeilen 
 
 ## Zinsrechnung (Interest Calculation)
 
-Die Seite Zinsrechnung berechnet die Zinsen für einen ausgewählten Gesellschafter und ein gewähltes Jahr. Sie ist erreichbar unter:
+Die Seite Zinsrechnung berechnet automatisiert die Zinsen für einen ausgewählten Gesellschafter und ein gewähltes Jahr. Sie ist erreichbar unter:
 
 `<base-url>/interest-calculation`
 
@@ -262,7 +262,7 @@ Nutzen Sie dazu die Auswahlelemente in der Kopfzeile. Sobald beide Werte gewähl
 
 Das Feld **Zinssatz** bestimmt den für die Berechnung herangezogenen Prozentsatz.
 
-[TODO: Screenshot mit Hervorhebung des Zinssatzfeldes einfügen.]
+![Interest Rate Field](https://github.com/nihas101/midas/blob/main/documentation/interest/de/interest_selection_interest_rate.png?raw=true)
 
 Wird der Zinssatz geändert, erfolgt die Neuberechnung automatisch. Es können nur gültige Prozentwerte eingegeben werden. Bei ungültigen Werten wird das Feld als fehlerhaft markiert und ein Hinweis ausgegeben.
 
@@ -270,12 +270,14 @@ Wird der Zinssatz geändert, erfolgt die Neuberechnung automatisch. Es können n
 
 Das Kontrollkästchen **Zinsen für diesen Gesellschafter in diesem Jahr automatisch buchen** bestimmt, ob der berechnete Zinsbetrag direkt als Buchung in der Buchungsansicht geführt wird.
 
-[TODO: Screenshot mit Hervorhebung des Kontrollkästchens zur automatischen Zinsverbuchung einfügen.]
+![Update Interest Automatically](https://github.com/nihas101/midas/blob/main/documentation/interest/de/interest_selection_update_interest_automatically.png?raw=true)
 
 Wenn aktiviert:
 * Eine bestehende systemgenerierte Zinsbuchung für das gewählte Jahr und den Gesellschafter wird mit dem neu errechneten Betrag aktualisiert.
 * Existiert noch keine Zinsbuchung, wird eine neue Zinsbuchung angelegt.
 * Die generierte Buchung wird auf Ende Dezember des gewählten Jahres datiert.
+
+![Update Interest Booking](https://github.com/nihas101/midas/blob/main/documentation/bookings/de/bookings_automated_interest.png?raw=true)
 
 Wenn deaktiviert, wird die Berechnung zwar angezeigt, die Buchung wird jedoch nicht automatisch erzeugt oder aktualisiert.
 
