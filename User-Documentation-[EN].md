@@ -8,7 +8,7 @@ The Main Page serves as the central hub of the application. It is available at:
 
 To open the page, select **Main View** in the navigation drawer or navigate to the application root.
 
-[TODO: Add a screenshot of the Main Page hub view]
+![Main Page](https://github.com/nihas101/midas/blob/main/documentation/main/en/main.png?raw=true)
 
 The page displays hub cards that provide direct access and quick descriptions for all major sections:
 
@@ -31,7 +31,7 @@ The Shareholders page provides an overview of the shareholders managed by the ap
 
 To open the page, select the **Shareholders** item in the navigation.
 
-[TODO: Add a screenshot of the Shareholders page]
+![Shareholders](https://github.com/nihas101/midas/blob/main/documentation/shareholders/en/shareholder.png?raw=true)
 
 The page contains a table showing the current shareholders.
 
@@ -43,7 +43,7 @@ A new shareholder can be created by clicking the **Add Shareholder** button. Thi
 * The shareholder’s first name
 * The shareholder’s last name
 
-[TODO: Add a screenshot of the page after clicking Add Shareholder.]
+![Shareholders - Adding a new shareholder](https://github.com/nihas101/midas/blob/main/documentation/shareholders/en/shareholder_add.png?raw=true)
 
 After entering the shareholder’s data, click **Save** to create the shareholder. To discard the entered data, click **Cancel** next to the entry fields.
 
@@ -51,21 +51,17 @@ After entering the shareholder’s data, click **Save** to create the shareholde
 
 Each shareholder row contains a list of available actions. These actions allow you to edit or delete the corresponding shareholder.
 
-[TODO: Add a screenshot highlighting the actions available for a shareholder row.]
-
 Clicking **Edit** makes the shareholder’s ID, first name, and last name editable. Click **Save** to persist the changes. Clicking **Cancel** discards the changes and restores the previous values.
 
 Clicking **Delete** opens a confirmation dialog asking whether the shareholder, including all associated data, should be deleted. Click **Delete** in the dialog to confirm the deletion. Clicking **Cancel** closes the dialog without deleting the shareholder.
 
-[TODO: Add a screenshot of the deletion confirmation dialog.]
+![Shareholders - Deleting a shareholder](https://github.com/nihas101/midas/blob/main/documentation/shareholders/en/shareholder_delete.png?raw=true)
 
 ### Deletion with Restrict Mode
 
-The Delete button may be disabled depending on the configured deletion mode. When the deletion mode is set to restrict, a shareholder cannot be deleted if other data is still associated with that shareholder. In this case the associated data must be deleted before the shareholder can be deleted. This is intended to prevent accidental deletion of shareholders.
+The Delete button may be disabled depending on the configured deletion mode. When the deletion mode is set to `RESTRICT`, a shareholder cannot be deleted if other data is still associated with that shareholder. In this case the associated data must be deleted before the shareholder can be deleted. This is intended to prevent accidental deletion of shareholders.
 
-[TODO: Add a screenshot showing the tooltip when a shareholder cannot be deleted]
-
-By default the mode is set to cascade, which will delete the shareholder and their associated data.
+By default the mode is set to `CASCADE`, which will delete the shareholder and their associated data.
 
 ---
 
@@ -77,7 +73,7 @@ The Bookings page is used to manage all financial bookings for a selected shareh
 
 To open the page, select the **Bookings** item in the navigation.
 
-[TODO: Add a screenshot of the Bookings page]
+![Bookings](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings.png?raw=true)
 
 The page is split into two tabs:
 1. **Bookings**: Displays the bookings table, opening balance, and action bar for the chosen shareholder and year.
@@ -91,7 +87,7 @@ Before bookings can be displayed or edited, select:
 
 Use the shareholder and year selectors in the header of the page. Once selected, URL query parameters (`?shareholder=<id>&year=<year>`) are updated automatically to preserve your selection across views and refreshes.
 
-[TODO: Add a screenshot highlighting the shareholder and year selectors in Bookings.]
+![Bookings - Selected Shareholder](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_selection.png?raw=true)
 
 ### Opening Balance
 
@@ -113,7 +109,7 @@ The **Update this shareholder's opening balance for next year automatically** ch
 
 Click the **Add Booking** button in the header action bar to open the **Add Booking** dialog.
 
-[TODO: Add a screenshot of the Add Booking dialog.]
+![Bookings - Add Booking](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_add.png?raw=true)
 
 The dialog contains the following fields:
 * **Shareholder**: Select the shareholder for the booking.
@@ -125,15 +121,13 @@ The dialog contains the following fields:
 
 Click **Save** to persist the booking or **Cancel** to discard. If an identical booking (matching shareholder, type, date, and comment) already exists, a duplicate warning dialog is displayed to prevent accidental duplicate entries.
 
-[TODO: Add a screenshot of the duplicate entry dialog.]
+![Bookings - Doublebook Warning](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_doublebook.png?raw=true)
 
 ### Editing and Deleting Bookings
 
 Each row in the bookings table contains action buttons:
 * **Edit**: Opens the **Edit Booking** dialog to modify booking details. Note: If an interest booking was automatically generated by the system, clicking edit directs you directly to the Interest Calculation page instead to edit the value there.
 * **Delete**: Opens a confirmation dialog detailing the booking type, date, and amount. Confirming removes the booking and recalculates all row totals and running balances.
-
-[TODO: Add a screenshot highlighting the edit and delete actions on a booking row.]
 
 ### Bookings Table Overview
 
@@ -146,8 +140,6 @@ The bookings table breaks down all records throughout the year and includes:
 * **Balance**: The running balance after applying the row transaction.
 * **Monthly & Cumulative Summaries**: Distinct summary rows showing monthly totals and cumulative running totals across the year.
 
-[TODO: Add a screenshot of the Bookings table showing transactions and summary rows.]
-
 ### Locking and Unlocking a Year
 
 The lock button in the header bar allows you to lock the selected year for the shareholder:
@@ -155,19 +147,17 @@ The lock button in the header bar allows you to lock the selected year for the s
 * Clicking the lock button opens a confirmation dialog.
 * Clicking unlock allows reopening a locked year after confirming the dialog.
 
-[TODO: Add a screenshot showing the Lock/Unlock button and confirmation dialog.]
+![Bookings - Locked](https://github.com/nihas101/midas/blob/main/documentation/bookings/de/bookings_locked.png?raw=true)
 
 ### Exporting Bookings to PDF
 
 Click the print/PDF icon in the header bar to immediately download a formatted PDF report of the current year's bookings for the selected shareholder.
 
-[TODO: Add a screenshot highlighting the PDF print button in the header bar.]
-
 ### Comment Templates Tab
 
 Switching to the **Comment Templates** tab allows creating and managing reusable booking comment descriptions.
 
-[TODO: Add a screenshot of the Comment Templates tab.]
+![Bookings - Comment Templates](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_comment_templates.png?raw=true)
 
 * **Add Template**: Click **Add Template** to open a dialog where you can enter description text and select which booking types the template applies to (or leave blank to make it available for all booking types).
 * **Edit**: Click the edit button on any template row to adjust its text or associated booking types.
@@ -185,13 +175,13 @@ The Account Statements page presents the annual account statement overview for a
 
 To open the page, select the **Account Statements** item in the navigation.
 
-[TODO: Add a screenshot of the Account Statements page]
+![Account Statements](https://github.com/nihas101/midas/blob/main/documentation/accountstatements/en/account_statements.png?raw=true)
 
 ### Selecting a Shareholder and Year
 
 Use the shareholder and year pickers in the header bar to select the desired record.
 
-[TODO: Add a screenshot of the Account Statements selection header.]
+![Account Statements](https://github.com/nihas101/midas/blob/main/documentation/accountstatements/en/account_statements_selection.png?raw=true)
 
 ### Statement Table and Structure
 
@@ -206,8 +196,6 @@ The main table presents an overview of all statement entries for the year:
 
 Below the main statement table, the **Closing Statement** table displays the final closing balance as of December 31st of the selected year.
 
-[TODO: Add a screenshot showing the statement table and closing statement balance.]
-
 ### Reordering Rows (Drag and Drop)
 
 Entries in the statement table can be reordered via drag-and-drop:
@@ -216,16 +204,12 @@ Entries in the statement table can be reordered via drag-and-drop:
 * The application automatically saves the custom order for that shareholder and year.
 * Drag-and-drop reordering is disabled when the year is locked.
 
-[TODO: Add a screenshot showing row reordering using drag-and-drop.]
-
 ### Excluding and Including Entries
 
 You can exclude specific booking rows from appearing in the final account statement:
 * Click the **Exclude** (slashed eye) icon on an entry row to hide it from the active statement.
 * To view excluded entries, check the **Show excluded entries** checkbox in the top action bar.
 * Once visible, click the **Include** (open eye) icon on an excluded entry to restore it to the active statement calculation.
-
-[TODO: Add a screenshot highlighting the Exclude/Include button and the Show Excluded Entries checkbox.]
 
 ### Adding and Managing Manual Entries
 
@@ -243,14 +227,12 @@ If there is a mismatch between the sum of active bookings and the calculated tot
 * The banner informs you of the exact discrepancy amount and compares the statement total against the bookings total.
 * The banner disappears automatically as soon as the amounts are balanced.
 
-[TODO: Add a screenshot of the Discrepancy warning banner.]
-
 ### Locking and PDF Export
 
 * **Lock / Unlock**: Uses the same unified locking control as the Bookings page. Locking prevents reordering, adding manual entries, editing amounts, or toggling exclusions.
 * **PDF Export**: Click the print/PDF icon in the header to download the official Account Statement PDF for the selected shareholder and year.
 
-[TODO: Add a screenshot showing the PDF export button in Account Statements.]
+![Account Statements](https://github.com/nihas101/midas/blob/main/documentation/accountstatements/en/account_locked.png?raw=true)
 
 ---
 
@@ -262,7 +244,7 @@ The Interest Calculation page calculates interest for a selected shareholder and
 
 To open the page, select **Interest Calculation** in the navigation.
 
-[TODO: Add a screenshot of the Interest Calculation page]
+![Interest](https://github.com/nihas101/midas/blob/main/documentation/interest/en/interest.png?raw=true)
 
 The page displays the interest calculation based on the selected shareholder’s bookings for the selected year.
 
@@ -274,7 +256,7 @@ Before a calculation can be displayed, select:
 
 Use the shareholder and year selectors in the header of the page.
 
-[TODO: Add a screenshot highlighting the shareholder and year selectors.]
+![Interest](https://github.com/nihas101/midas/blob/main/documentation/interest/en/interest_selection.png?raw=true)
 
 Once both values have been selected, the page loads the applicable bookings and displays the interest calculation. If either value is missing, the calculation table remains empty and the page actions are unavailable.
 
@@ -305,8 +287,6 @@ When disabled, the interest calculation is displayed but the corresponding inter
 
 The calculation table displays the result broken down by month.
 
-[TODO: Add a screenshot of the interest calculation table.]
-
 The table includes the following information:
 
 | Column               | Description                                             |
@@ -325,8 +305,6 @@ If no interest-related bookings exist for the selected shareholder and year, the
 
 The selected shareholder and year can be locked using the lock control in the page header. Clicking on it will open a dialog asking for confirmation before locking this year for the shareholder.
 
-[TODO: Add a screenshot highlighting the lock control.]
-
 When the calculation is locked:
 * The interest rate field becomes read-only.
 * The Update Interest Automatically checkbox is disabled.
@@ -334,13 +312,11 @@ When the calculation is locked:
 
 Unlock the shareholder for this year to edit the interest rate or change the automatic update setting.
 
-[TODO: Add a screenshot showing the page in its locked state.]
+![Interest - Locked](https://github.com/nihas101/midas/blob/main/documentation/interest/en/interest_locked.png?raw=true)
 
 ### Exporting the Calculation
 
 The calculation can be exported as PDF using the export action in the page header.
-
-[TODO: Add a screenshot highlighting the export button]
 
 ---
 
@@ -352,7 +328,7 @@ The Export page provides exports for comprehensive reports for multiple sharehol
 
 To open the page, select the **Export** item in the navigation.
 
-[TODO: Add a screenshot of the Export page]
+![Export](https://github.com/nihas101/midas/blob/main/documentation/export/en/export.png?raw=true)
 
 ### Configuration Options
 
@@ -375,15 +351,11 @@ The export form contains the following configuration controls:
    * **PDF**: Generates printable, formatted document files.
    * One or both formats can be selected simultaneously.
 
-[TODO: Add a screenshot highlighting the Export configuration form.]
-
 ### Running the Export
 
 * The **Run Export** button is only enabled when at least one shareholder, at least one view, at least one format, and valid dates are selected.
 * Clicking **Run Export** triggers the generation process and downloads the files directly in your browser.
 * A notification indicates when the export encountered an unexpected error.
-
-[TODO: Add a screenshot showing successful export notification and file download.]
 
 ---
 
@@ -395,7 +367,7 @@ The Backup page allows users to create and download complete database and system
 
 To open the page, select the **Backup** item in the navigation.
 
-[TODO: Add a screenshot of the Backup page]
+![Backup](https://github.com/nihas101/midas/blob/main/documentation/backup/en/backup.png?raw=true)
 
 ### Status Overview
 
@@ -407,8 +379,6 @@ The page displays the timestamp of the last successful backup which shows the fo
 * Once preparation is complete, a `.zip` archive containing the database snapshot and backup files begins downloading automatically.
 * A success notification confirms the backup, and the *Last backup* timestamp updates to the current date and time.
 
-[TODO: Add a screenshot of the backup in progress and success notification.]
-
 ---
 
 ## Settings
@@ -419,7 +389,7 @@ The Settings page enables users to customize application-wide preferences and ap
 
 To open the page, select the **Settings** item in the navigation.
 
-[TODO: Add a screenshot of the Settings page]
+![Settings](https://github.com/nihas101/midas/blob/main/documentation/settings/en/settings.png?raw=true)
 
 The settings table provides the following configuration options:
 
