@@ -229,8 +229,6 @@ Weicht die Summe der Buchungen von der Summe der nicht-vortragsbezogenen Zeilen 
 * Der Warnbalken weist auf die genaue Differenz hin und stellt den Gesamtwert des Abrechnungskontos dem Gesamtwert der Buchungen gegenüber.
 * Sobald die Werte wieder übereinstimmen, verschwindet der Hinweis automatisch.
 
-[TODO: Screenshot des Abweichungs-Warnhinweises einfügen.]
-
 ### Sperren und PDF-Export
 
 * **Sperren / Entsperren**: Verwendet dieselbe einheitliche Sperrfunktion wie die Buchungsansicht. Das Sperren verhindert Neuanordnungen, das Hinzufügen manueller Einträge, Betragsänderungen und das Umschalten von Ausschlüssen.
@@ -286,8 +284,6 @@ Wenn deaktiviert, wird die Berechnung zwar angezeigt, die Buchung wird jedoch ni
 ### Zinsberechnungstabelle
 
 Die Tabelle zeigt das Ergebnis aufgeschlüsselt nach Monaten an.
-
-[TODO: Screenshot der Zinsberechnungstabelle einfügen.]
 
 Die Tabelle enthält folgende Spalten:
 
