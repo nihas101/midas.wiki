@@ -147,7 +147,7 @@ The lock button in the header bar allows you to lock the selected year for the s
 * Clicking the lock button opens a confirmation dialog.
 * Clicking unlock allows reopening a locked year after confirming the dialog.
 
-![Bookings - Locked](https://github.com/nihas101/midas/blob/main/documentation/bookings/de/bookings_locked.png?raw=true)
+![Bookings - Locked](https://github.com/nihas101/midas/blob/main/documentation/bookings/en/bookings_locked.png?raw=true)
 
 ### Exporting Bookings to PDF
 
