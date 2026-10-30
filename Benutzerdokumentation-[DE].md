@@ -99,7 +99,7 @@ Das Eingabefeld **Anfangssaldo** ermöglicht das Festlegen des Startbetrags für
 
 Das Kontrollkästchen **Anfangssaldo dieses Gesellschafters für das nächste Jahr automatisch aktualisieren** steuert, ob der errechnete Endsaldo des gewählten Jahres automatisch als Anfangssaldo in das Folgejahr übernommen wird.
 
-* Wenn aktiviert, aktualisiert oder erstellt jede Neuberechnung des Saldos im aktuellen Jahr automatisch den systemgenerierten Anfangssaldo des nächsten Jahres.
+* Wenn aktiviert, aktualisiert oder erstellt jede Neuberechnung des Saldos im aktuellen Jahr automatisch den systemgenerierten Anfangssaldo des nächsten Jahres (und nur für das nächste Jahr, nicht die darauffolgenden Jahre).
 * Wurde für das Folgejahr bereits manuell ein Anfangssaldo eingegeben, erscheint beim Aktivieren ein Warndialog mit der Bitte um Bestätigung, bevor der bestehende Wert überschrieben wird.
 * Ist das Folgejahr gesperrt, ist dieses Kontrollkästchen deaktiviert.
 
