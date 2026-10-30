@@ -99,7 +99,7 @@ The **Opening Balance** input field allows setting the starting balance for the 
 
 The **Update this shareholder's opening balance for next year automatically** checkbox controls whether the final computed balance of the selected year automatically transfers to the subsequent year as its opening balance.
 
-* When enabled, any balance recalculation in the current year automatically updates or creates the system-generated opening balance for the following year.
+* When enabled, any balance recalculation in the current year automatically updates or creates the system-generated opening balance for the following year (and only the next year, not the subsequent years).
 * If a user already manually entered an opening balance for the next year, enabling this setting triggers a warning dialog asking for confirmation before overwriting the existing value.
 * If the subsequent year is locked, this toggle is disabled.
 
